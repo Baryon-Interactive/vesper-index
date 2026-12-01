@@ -1,3 +1,14 @@
+## 0.3.16 (2026-12-01)
+
+- The rain-night streets are busier: air conditioners, balconies, window boxes, hanging signs, shopfront frames, newspaper boxes and fixtures along the back alleys. The bank's front is now a dark roller shutter between old brick piers.
+- Fixed a safe or other two-person item not counting as loaded when two players set it down in the back of the van together.
+- First job: the hammer now finds the last row of boards through the gap you've already made, so you no longer need to switch to the saw.
+- Piano practice: the crew no longer starts standing on top of the piano, so you can lift it straight away.
+- Safehouse photo: a lighter backdrop and a fill light, so dark outfits stand out in the photo and on the results screen.
+- Settings: every button fits its text in English, Chinese and Japanese (the push-to-talk button was cut off in Chinese).
+- Windows: replays start faster.
+- Everyone in an online crew needs 0.3.16.
+
 ## 0.3.15 (2026-11-25)
 
 - Van cosmetics now use your private cash and are yours for good: paint, lettering, add-ons, wheels, wear and neon stay owned through bankruptcy and new careers. Anything you already owned is kept. Buying a van and performance upgrades still use crew cash. Online, the van shows the host's look, and anyone can buy cosmetics for their own profile.
